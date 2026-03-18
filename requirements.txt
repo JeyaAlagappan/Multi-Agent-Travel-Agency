@@ -1,0 +1,17 @@
+# AI Travel Assistant v2.0 — Dependencies
+
+# Core framework
+autogen-agentchat==0.7.5
+autogen-ext[openai]
+
+# LLM client
+openai>=1.30.0
+
+# Web UI
+streamlit>=1.35.0
+
+# API calls
+requests>=2.31.0
+
+# Environment management
+python-dotenv>=1.0.0
