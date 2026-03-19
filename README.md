@@ -1,11 +1,11 @@
-# 🌍 AI Travel Assistant v2.0
+# 🌍 AI Travel Assistant 
 
 > A multi-agent AI system that plans complete trips using 7 specialized agents, real API integrations, and a Streamlit UI — built with [AutoGen 0.7.5](https://github.com/microsoft/autogen) + OpenAI GPT-4.1.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)
 ![AutoGen](https://img.shields.io/badge/AutoGen-0.7.5-green)
 ![Streamlit](https://img.shields.io/badge/Streamlit-UI-red?logo=streamlit)
-![License](https://img.shields.io/badge/License-MIT-yellow)
+
 
 ---
 
@@ -87,20 +87,19 @@ You provide your trip details and preferences → 7 AI agents collaborate to pro
 
 ### vs. Typical Tutorial Projects
 
-| Feature | v1.0 (Basic) | v2.0 (This Project) |
-|---------|:---:|:---:|
-| Multi-agent orchestration | ✅ | ✅ |
-| Real API integrations | ✅ | ✅ |
-| Input validation | ❌ | ✅ |
-| Honest error handling (no fake data) | ❌ | ✅ |
-| User preferences (budget/style/diet) | ❌ | ✅ |
-| LLM-powered itinerary (not templates) | ❌ | ✅ |
-| Feedback loop (re-planning) | ❌ | ✅ |
-| Streamlit Web UI | ❌ | ✅ |
-| Dynamic email recipient | ❌ | ✅ |
-| Retry logic on API failures | ❌ | ✅ |
-| Downloadable plan export | ❌ | ✅ |
-| Production-ready code structure | ❌ | ✅ |
+| Feature 
+| Multi-agent orchestration 
+| Real API integrations 
+| Input validation 
+| Honest error handling (no fake data) 
+| User preferences (budget/style/diet) 
+| LLM-powered itinerary (not templates)
+| Feedback loop (re-planning) 
+| Streamlit Web UI 
+| Dynamic email recipient 
+| Retry logic on API failures 
+| Downloadable plan export 
+| Production-ready code structure 
 
 ---
 
@@ -202,39 +201,4 @@ ai-travel-assistant/
 └── README.md          # This file
 ```
 
----
 
-## 🛣️ Future Roadmap
-
-- [ ] Add ChromaDB vector store for destination knowledge (RAG)
-- [ ] Multi-model support (switch between GPT-4, Claude, Mistral)
-- [ ] Conversation memory across sessions
-- [ ] Google Maps integration for route planning
-- [ ] Price comparison across multiple booking APIs
-- [ ] Export to PDF/calendar formats
-
----
-
-## 🤝 Contributing
-
-PRs welcome! Areas that need help:
-- Adding more IATA code mappings
-- Integrating additional hotel/flight APIs
-- Building destination knowledge bases
-- UI/UX improvements
-
----
-
-## 📄 License
-
-MIT License — see [LICENSE](LICENSE) for details.
-
----
-
-<div align="center">
-
-**Built with ❤️ using AutoGen + OpenAI + Streamlit**
-
-*From a 30-line script to a production-grade multi-agent system*
-
-</div>
